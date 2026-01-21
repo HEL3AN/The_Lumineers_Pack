@@ -1,0 +1,6 @@
+items.Example_Block.name=Example Block
+items.Upgrade_Backpack_Light.name=Attach Backpack Light
+items.Upgrade_Backpack_Light.description=Attach light to your backpack
+iteractions.backpackLightIteraction.compeleted=Light added to backpack!
+iteractions.backpackLightIteraction.dontHaveBackpack=To attach light you need a backpack!
+iteractions.backpackLightIteraction.alreadyHaveBackpackLight=You already have backpack light!

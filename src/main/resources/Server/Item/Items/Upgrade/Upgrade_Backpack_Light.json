@@ -1,0 +1,84 @@
+{
+  "Icon": "Icons/ItemsGenerated/Upgrade_Backpack_Light.png",
+  "TranslationProperties": {
+    "Name": "server.items.Upgrade_Backpack_Light.name",
+    "Description": "server.items.Upgrade_Backpack_Light.description"
+  },
+  "Quality": "Uncommon",
+  "MaxStack": 1,
+  "ItemLevel": 20,
+  "Categories": [
+    "Upgrade"
+  ],
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ItemId": "Furniture_Crude_Torch",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Fabric_Scrap_Linen",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Deco_Rope",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "Workbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Workbench_Tinkering"
+        ],
+        "RequiredTierLevel": 2
+      }
+    ]
+  },
+  "PlayerAnimationsId": "Item",
+  "Model": "Items/Consumables/Recipes/Recipe.blockymodel",
+  "Texture": "Items/Consumables/Recipes/Recipe_Texture.png",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -13.5
+    ]
+  },
+  "Consumable": true,
+  "Interactions": {
+    "Primary": {
+      "Interactions": [
+        {
+          "Type": "BackpackLightIteraction"
+        }
+      ]
+    },
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "BackpackLightIteraction"
+        }
+      ]
+    }
+  },
+  "Tags": {
+    "Family": [
+      "Backpack"
+    ],
+    "Type": [
+      "Upgrade"
+    ]
+  },
+  "Utility": {
+    "Usable": false
+  },
+  "Variant": false
+}
