@@ -4,3 +4,7 @@ items.Upgrade_Backpack_Light.description=Attach light to your backpack
 iteractions.backpackLightIteraction.compeleted=Light added to backpack!
 iteractions.backpackLightIteraction.dontHaveBackpack=To attach light you need a backpack!
 iteractions.backpackLightIteraction.alreadyHaveBackpackLight=You already have backpack light!
+commands.backpacklight.dontHaveUpgrade=You need the backpack light upgrade to use this command!
+ui.custom.backpacklight.settings.dim=Dim
+ui.custom.backpacklight.settings.normal=Normal
+ui.custom.backpacklight.settings.bright=Bright

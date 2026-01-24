@@ -1,8 +1,7 @@
 package hel3an.backpacklightplugin;
 
+import com.hypixel.hytale.component.ComponentType;
 import com.hypixel.hytale.component.Store;
-import com.hypixel.hytale.protocol.InteractionState;
-import com.hypixel.hytale.server.core.Message;
 import com.hypixel.hytale.server.core.entity.entities.Player;
 import com.hypixel.hytale.server.core.entity.entities.player.data.UniqueItemUsagesComponent;
 import com.hypixel.hytale.server.core.event.events.player.PlayerReadyEvent;
@@ -13,7 +12,8 @@ import javax.annotation.Nonnull;
 
 import com.hypixel.hytale.server.core.universe.PlayerRef;
 import com.hypixel.hytale.server.core.universe.world.storage.EntityStore;
-import com.hypixel.hytale.server.core.util.NotificationUtil;
+import hel3an.backpacklightplugin.commands.BackpackLightSettingsCommand;
+import hel3an.backpacklightplugin.components.BackpackLightData;
 import hel3an.backpacklightplugin.iteractions.BackpackLightIteraction;
 import hel3an.backpacklightplugin.system.BackpackLightSystem;
 
@@ -26,7 +26,16 @@ public class BackpackLightPlugin extends JavaPlugin {
         super(init);
     }
 
+    public static ComponentType<EntityStore, BackpackLightData> BACKPACK_LIGHT_DATA;
+
     protected void setup() {
+        super.setup();
+        BACKPACK_LIGHT_DATA = getEntityStoreRegistry().registerComponent(
+                BackpackLightData.class,
+                "BackpackLightData",
+                BackpackLightData.CODEC
+        );
+        this.getCommandRegistry().registerCommand(new BackpackLightSettingsCommand());
         getEventRegistry().registerGlobal(PlayerReadyEvent.class, event -> {
             Player player = event.getPlayer();
             assert player != null;
