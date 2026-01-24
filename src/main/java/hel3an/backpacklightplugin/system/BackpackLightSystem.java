@@ -77,7 +77,11 @@ public class BackpackLightSystem {
             if (existing != null) {
                 existing.setColorLight(lightMode.light);
                 saved.setMode(lightMode.id);
-                player.getPlayerConfigData().markChanged();
+            } else if (lightMode.id != LightMode.NONE.id) {
+                applyPlayerLight(player);
+                existing = (DynamicLight) store.getComponent(player.getReference(), componentType);
+                existing.setColorLight(lightMode.light);
+                saved.setMode(LightMode.NORMAL.id);
             }
         }
     }
